@@ -1,0 +1,10 @@
+body{
+    background-color: brown;
+}
+
+ @media (max-width: 768px){
+    background-color: -webtick-search-results-decoration;;
+ }
+ body{
+    background-color: blue;
+ }
